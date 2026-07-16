@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autosubtitles"
+version = "1.0.0"
+description = "One step from a video with audio to a subtitled video (transcribe + burn/embed)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "txemaromero" }]
+dependencies = ["faster-whisper"]
+
+[project.scripts]
+autosubtitles = "autosubtitles.cli:main"
+
+[project.gui-scripts]
+autosubtitles-gui = "autosubtitles.gui:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

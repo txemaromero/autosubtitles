@@ -1,0 +1,11 @@
+# autosubtitles has a single pip dependency: faster-whisper (phase 1).
+#
+# It is imported lazily, so `import autosubtitles` and the unit tests work
+# without it installed; you only need it to actually transcribe.
+faster-whisper
+
+# External requirements (NOT installed with pip):
+#   - Python 3.10 or later
+#   - tkinter (bundled with the standard Python installer on Windows/macOS;
+#     on Linux it may need a system package, e.g. `sudo apt install python3-tk`)
+#   - FFmpeg and ffprobe on the PATH  ->  https://ffmpeg.org/download.html

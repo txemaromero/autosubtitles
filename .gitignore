@@ -1,0 +1,34 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# App settings written at runtime
+settings.json
+
+# Temporary audio extracted during transcription (created and deleted by the
+# pipeline; never meant to be committed).
+*.wav
+
+# NOTE: sample videos (*.mp4/…) and the intermediate subtitles under srt/ ARE
+# tracked on purpose (end-to-end sample). They are large, so a fresh clone is
+# heavy; migrate them to Git LFS if that becomes a problem.
